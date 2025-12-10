@@ -1,0 +1,81 @@
+# ejercicio 1
+asignaturas = ["Matemáticas", "Física", "Química", "Historia", "Lengua"]
+print(asignaturas)
+
+# ejercicio 2
+asignaturas = ["Matemáticas", "Física", "Química", "Historia", "Lengua"]
+for asignatura in asignaturas:
+    print(f"Yo estudio {asignatura}")
+ # ejercicio 3
+    asignaturas = ["Matemáticas", "Física", "Química", "Historia", "Lengua"]
+notas = []
+
+for asignatura in asignaturas:
+    nota = float(input(f"Introduce la nota de {asignatura}: "))
+    notas.append(nota)
+
+for asignatura, nota in zip(asignaturas, notas):
+    print(f"En {asignatura} has sacado {nota}")
+
+# ejercicio 4
+numeros_ganadores = input("Introduce los números ganadores de la lotería separados por comas: ")
+numeros_ganadores = [int(num) for num in numeros_ganadores.split(",")]
+numeros_ganadores.sort()
+print("Números ganadores ordenados:", numeros_ganadores)
+
+#ejercicio 5
+numeros = list(range(1, 11))
+numeros_inversos = numeros[::-1]
+print("Números en orden inverso:", ", ".join(map(str, numeros_inversos)))
+
+# ejercicio 6
+asignaturas = ["Matemáticas", "Física", "Química", "Historia", "Lengua"]
+notas = []
+
+for asignatura in asignaturas:
+    nota = float(input(f"Introduce la nota de {asignatura}: "))
+    notas.append(nota)
+
+asignaturas_repetir = [asignatura for asignatura, nota in zip(asignaturas, notas) if nota < 5]
+print("Asignaturas que tienes que repetir:", asignaturas_repetir)
+
+# ejercicio 7
+abecedario = [chr(i) for i in range(97, 123)]  # Letras de la 'a' a la 'z'
+abecedario = [letra for index, letra in enumerate(abecedario) if (index + 1) % 3 != 0]
+print("Abecedario sin letras en posiciones múltiplos de 3:", abecedario)
+
+# ejercicio 8
+palabra = input("Introduce una palabra: ")
+if palabra == palabra[::-1]:
+    print(f"{palabra} es un palíndromo.")
+else:
+    print(f"{palabra} no es un palíndromo.")
+
+# ejercicio 9
+palabra = input("Introduce una palabra: ")
+vocales = "aeiou"
+conteo_vocales = {vocal: palabra.lower().count(vocal) for vocal in vocales}
+print("Conteo de vocales:", conteo_vocales)
+
+# ejercicio 10
+precios = [50, 75, 46, 22, 80, 65, 8]
+print("Precio menor:", min(precios))
+print("Precio mayor:", max(precios))
+
+# ejercicio 11
+vector1 = [1, 2, 3]
+vector2 = [-1, 0, 2]
+producto_escalar = sum(a * b for a, b in zip(vector1, vector2))
+print("Producto escalar:", producto_escalar)
+
+# ejercicio 12
+numeros = input("Introduce una muestra de números separados por comas: ")
+numeros = [float(num) for num in numeros.split(",")]
+media = sum(numeros) / len(numeros)
+desviacion_tipica = (sum((x - media) ** 2 for x in numeros) / len(numeros)) ** 0.5
+print("Media:", media)
+print("Desviación típica:", desviacion_tipica)
+
+
+
+
